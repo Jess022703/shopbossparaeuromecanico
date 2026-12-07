@@ -1,0 +1,56 @@
+{
+  "formula": "pi/4 * diametro_mm^2 * carrera_mm * 6 / 1000 = cm3",
+  "variantes": [
+    {
+      "nombre": "Boxster 2.7",
+      "codigo": "MA1.22",
+      "cc_oficial": 2706,
+      "diametro": 89,
+      "carrera": 72.5,
+      "cv": 265,
+      "nm": 280,
+      "cc_calculada": 2706.195,
+      "diferencia_cc": 0.195
+    },
+    {
+      "nombre": "Boxster S 3.4",
+      "codigo": "MA1.23",
+      "cc_oficial": 3436,
+      "diametro": 97,
+      "carrera": 77.5,
+      "cv": 315,
+      "nm": 360,
+      "cc_calculada": 3436.262,
+      "diferencia_cc": 0.262
+    },
+    {
+      "nombre": "Boxster GTS 3.4",
+      "codigo": "MA1.23",
+      "cc_oficial": 3436,
+      "diametro": 97,
+      "carrera": 77.5,
+      "cv": 330,
+      "nm": 370,
+      "cc_calculada": 3436.262,
+      "diferencia_cc": 0.262
+    },
+    {
+      "nombre": "Boxster Spyder 3.8",
+      "codigo": "MDB.XA",
+      "cc_oficial": 3800,
+      "diametro": 102,
+      "carrera": 77.5,
+      "cv": 375,
+      "nm": 420,
+      "cc_calculada": 3799.646,
+      "diferencia_cc": -0.354
+    }
+  ],
+  "comprobacion_errata_3_4": {
+    "diametro_incorrecto_mm": 99,
+    "carrera_mm": 77.5,
+    "cilindrada_resultante_cm3": 3579.425,
+    "cilindrada_oficial_cm3": 3436,
+    "conclusion": "99 mm es incompatible con la cilindrada declarada; usar 97 mm"
+  }
+}

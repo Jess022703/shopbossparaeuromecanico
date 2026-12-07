@@ -1,0 +1,335 @@
+{
+  "schema": "shopboss.engine.scroll.v1",
+  "asset": "Porsche Boxster 981 MA1.23 3.4",
+  "tipo": "visualización artística exploded-view; no instrucción de desmontaje",
+  "scroll_normalizado": [
+    0,
+    1
+  ],
+  "recomendacion": "Usar scrubbing continuo, cámara interpolada y geometría persistente; no recargar GLB por etapa.",
+  "etapas": [
+    {
+      "id": "00_hero",
+      "orden": 0,
+      "inicio": 0.0,
+      "fin": 0.06,
+      "titulo": "Motor completo",
+      "grupos_activos": [],
+      "camara": {
+        "azimut_grados": 38,
+        "elevacion_grados": 24,
+        "zoom_relativo": 1.0,
+        "target": "centro visual de las piezas activas, no necesariamente origen",
+        "interpolacion": "smoothstep"
+      },
+      "animacion": {
+        "progreso_local": "clamp((scroll-inicio)/(fin-inicio),0,1)",
+        "entrada": 0.0,
+        "fin_movimiento": 0.72,
+        "hold": 0.28,
+        "stagger_por_pieza": 0.035,
+        "rotacion_extra": "ninguna salvo piezas con eje de extracción ambiguo; priorizar traducción legible"
+      },
+      "nota": "Hero three-quarter; reconocimiento de la silueta y admisión."
+    },
+    {
+      "id": "01_admision",
+      "orden": 1,
+      "inicio": 0.06,
+      "fin": 0.14,
+      "titulo": "Admisión",
+      "grupos_activos": [
+        "admision"
+      ],
+      "camara": {
+        "azimut_grados": 25,
+        "elevacion_grados": 34,
+        "zoom_relativo": 1.1,
+        "target": "centro visual de las piezas activas, no necesariamente origen",
+        "interpolacion": "smoothstep"
+      },
+      "animacion": {
+        "progreso_local": "clamp((scroll-inicio)/(fin-inicio),0,1)",
+        "entrada": 0.0,
+        "fin_movimiento": 0.72,
+        "hold": 0.28,
+        "stagger_por_pieza": 0.035,
+        "rotacion_extra": "ninguna salvo piezas con eje de extracción ambiguo; priorizar traducción legible"
+      },
+      "nota": "Admisión sube por +Z; filtros se abren también en ±Y."
+    },
+    {
+      "id": "02_electrico_combustible",
+      "orden": 2,
+      "inicio": 0.14,
+      "fin": 0.22,
+      "titulo": "Encendido y combustible",
+      "grupos_activos": [
+        "encendido",
+        "combustible"
+      ],
+      "camara": {
+        "azimut_grados": 55,
+        "elevacion_grados": 32,
+        "zoom_relativo": 1.13,
+        "target": "centro visual de las piezas activas, no necesariamente origen",
+        "interpolacion": "smoothstep"
+      },
+      "animacion": {
+        "progreso_local": "clamp((scroll-inicio)/(fin-inicio),0,1)",
+        "entrada": 0.0,
+        "fin_movimiento": 0.72,
+        "hold": 0.28,
+        "stagger_por_pieza": 0.035,
+        "rotacion_extra": "ninguna salvo piezas con eje de extracción ambiguo; priorizar traducción legible"
+      },
+      "nota": "Rampas, bomba, inyectores y bobinas se escalonan para mostrar cada bancada."
+    },
+    {
+      "id": "03_escape",
+      "orden": 3,
+      "inicio": 0.22,
+      "fin": 0.3,
+      "titulo": "Escape",
+      "grupos_activos": [
+        "escape"
+      ],
+      "camara": {
+        "azimut_grados": 125,
+        "elevacion_grados": 18,
+        "zoom_relativo": 1.18,
+        "target": "centro visual de las piezas activas, no necesariamente origen",
+        "interpolacion": "smoothstep"
+      },
+      "animacion": {
+        "progreso_local": "clamp((scroll-inicio)/(fin-inicio),0,1)",
+        "entrada": 0.0,
+        "fin_movimiento": 0.72,
+        "hold": 0.28,
+        "stagger_por_pieza": 0.035,
+        "rotacion_extra": "ninguna salvo piezas con eje de extracción ambiguo; priorizar traducción legible"
+      },
+      "nota": "Colectores salen hacia ±Y y −Z; no cruzar la trayectoria de las culatas."
+    },
+    {
+      "id": "04_accesorios_refrigeracion",
+      "orden": 4,
+      "inicio": 0.3,
+      "fin": 0.38,
+      "titulo": "Accesorios y refrigeración",
+      "grupos_activos": [
+        "accesorios",
+        "refrigeracion",
+        "soportes"
+      ],
+      "camara": {
+        "azimut_grados": -35,
+        "elevacion_grados": 20,
+        "zoom_relativo": 1.17,
+        "target": "centro visual de las piezas activas, no necesariamente origen",
+        "interpolacion": "smoothstep"
+      },
+      "animacion": {
+        "progreso_local": "clamp((scroll-inicio)/(fin-inicio),0,1)",
+        "entrada": 0.0,
+        "fin_movimiento": 0.72,
+        "hold": 0.28,
+        "stagger_por_pieza": 0.035,
+        "rotacion_extra": "ninguna salvo piezas con eje de extracción ambiguo; priorizar traducción legible"
+      },
+      "nota": "Vista del lado de correa; extracción dominante −X."
+    },
+    {
+      "id": "05_carter_lubricacion",
+      "orden": 5,
+      "inicio": 0.38,
+      "fin": 0.46,
+      "titulo": "Cárter y lubricación",
+      "grupos_activos": [
+        "carter_aceite",
+        "lubricacion",
+        "ventilacion"
+      ],
+      "camara": {
+        "azimut_grados": 65,
+        "elevacion_grados": -18,
+        "zoom_relativo": 1.16,
+        "target": "centro visual de las piezas activas, no necesariamente origen",
+        "interpolacion": "smoothstep"
+      },
+      "animacion": {
+        "progreso_local": "clamp((scroll-inicio)/(fin-inicio),0,1)",
+        "entrada": 0.0,
+        "fin_movimiento": 0.72,
+        "hold": 0.28,
+        "stagger_por_pieza": 0.035,
+        "rotacion_extra": "ninguna salvo piezas con eje de extracción ambiguo; priorizar traducción legible"
+      },
+      "nota": "Cámara baja; cárter baja en −Z y bomba sale en +X."
+    },
+    {
+      "id": "06_tapas_arboles",
+      "orden": 6,
+      "inicio": 0.46,
+      "fin": 0.56,
+      "titulo": "Tapas, árboles y válvulas",
+      "grupos_activos": [
+        "tapas_arboles",
+        "valvulas"
+      ],
+      "camara": {
+        "azimut_grados": 35,
+        "elevacion_grados": 44,
+        "zoom_relativo": 1.22,
+        "target": "centro visual de las piezas activas, no necesariamente origen",
+        "interpolacion": "smoothstep"
+      },
+      "animacion": {
+        "progreso_local": "clamp((scroll-inicio)/(fin-inicio),0,1)",
+        "entrada": 0.0,
+        "fin_movimiento": 0.72,
+        "hold": 0.28,
+        "stagger_por_pieza": 0.035,
+        "rotacion_extra": "ninguna salvo piezas con eje de extracción ambiguo; priorizar traducción legible"
+      },
+      "nota": "Tapas hacia +Z/±Y; cuatro árboles quedan visibles antes de abrir culatas."
+    },
+    {
+      "id": "07_distribucion",
+      "orden": 7,
+      "inicio": 0.56,
+      "fin": 0.64,
+      "titulo": "Distribución",
+      "grupos_activos": [
+        "distribucion"
+      ],
+      "camara": {
+        "azimut_grados": -5,
+        "elevacion_grados": 24,
+        "zoom_relativo": 1.15,
+        "target": "centro visual de las piezas activas, no necesariamente origen",
+        "interpolacion": "smoothstep"
+      },
+      "animacion": {
+        "progreso_local": "clamp((scroll-inicio)/(fin-inicio),0,1)",
+        "entrada": 0.0,
+        "fin_movimiento": 0.72,
+        "hold": 0.28,
+        "stagger_por_pieza": 0.035,
+        "rotacion_extra": "ninguna salvo piezas con eje de extracción ambiguo; priorizar traducción legible"
+      },
+      "nota": "Vista frontal del lado de cadenas; tensores y guías se separan con pequeño stagger."
+    },
+    {
+      "id": "08_culatas",
+      "orden": 8,
+      "inicio": 0.64,
+      "fin": 0.73,
+      "titulo": "Culatas y juntas",
+      "grupos_activos": [
+        "culatas"
+      ],
+      "camara": {
+        "azimut_grados": 145,
+        "elevacion_grados": 28,
+        "zoom_relativo": 1.3,
+        "target": "centro visual de las piezas activas, no necesariamente origen",
+        "interpolacion": "smoothstep"
+      },
+      "animacion": {
+        "progreso_local": "clamp((scroll-inicio)/(fin-inicio),0,1)",
+        "entrada": 0.0,
+        "fin_movimiento": 0.72,
+        "hold": 0.28,
+        "stagger_por_pieza": 0.035,
+        "rotacion_extra": "ninguna salvo piezas con eje de extracción ambiguo; priorizar traducción legible"
+      },
+      "nota": "Culatas salen a lo largo de ±Y; juntas conservan un plano de lectura separado."
+    },
+    {
+      "id": "09_pistones_bielas",
+      "orden": 9,
+      "inicio": 0.73,
+      "fin": 0.83,
+      "titulo": "Pistones y bielas",
+      "grupos_activos": [
+        "pistones_bielas"
+      ],
+      "camara": {
+        "azimut_grados": 150,
+        "elevacion_grados": 20,
+        "zoom_relativo": 1.38,
+        "target": "centro visual de las piezas activas, no necesariamente origen",
+        "interpolacion": "smoothstep"
+      },
+      "animacion": {
+        "progreso_local": "clamp((scroll-inicio)/(fin-inicio),0,1)",
+        "entrada": 0.0,
+        "fin_movimiento": 0.72,
+        "hold": 0.28,
+        "stagger_por_pieza": 0.035,
+        "rotacion_extra": "ninguna salvo piezas con eje de extracción ambiguo; priorizar traducción legible"
+      },
+      "nota": "Seis conjuntos escalonados por bancada; no explotar todos los aros en la toma general."
+    },
+    {
+      "id": "10_ciguenal",
+      "orden": 10,
+      "inicio": 0.83,
+      "fin": 0.92,
+      "titulo": "Cigüeñal y cojinetes",
+      "grupos_activos": [
+        "ciguenal"
+      ],
+      "camara": {
+        "azimut_grados": 115,
+        "elevacion_grados": 30,
+        "zoom_relativo": 1.25,
+        "target": "centro visual de las piezas activas, no necesariamente origen",
+        "interpolacion": "smoothstep"
+      },
+      "animacion": {
+        "progreso_local": "clamp((scroll-inicio)/(fin-inicio),0,1)",
+        "entrada": 0.0,
+        "fin_movimiento": 0.72,
+        "hold": 0.28,
+        "stagger_por_pieza": 0.035,
+        "rotacion_extra": "ninguna salvo piezas con eje de extracción ambiguo; priorizar traducción legible"
+      },
+      "nota": "Cigüeñal sube en +Z; casquetes se ordenan cerca de sus alojamientos."
+    },
+    {
+      "id": "11_bloque_final",
+      "orden": 11,
+      "inicio": 0.92,
+      "fin": 1.0,
+      "titulo": "Bloque desnudo",
+      "grupos_activos": [
+        "bloque"
+      ],
+      "camara": {
+        "azimut_grados": 40,
+        "elevacion_grados": 26,
+        "zoom_relativo": 1.0,
+        "target": "centro visual de las piezas activas, no necesariamente origen",
+        "interpolacion": "smoothstep"
+      },
+      "animacion": {
+        "progreso_local": "clamp((scroll-inicio)/(fin-inicio),0,1)",
+        "entrada": 0.0,
+        "fin_movimiento": 0.72,
+        "hold": 0.28,
+        "stagger_por_pieza": 0.035,
+        "rotacion_extra": "ninguna salvo piezas con eje de extracción ambiguo; priorizar traducción legible"
+      },
+      "nota": "Plano final del cárter-bloque; opción de corte técnico claramente etiquetado."
+    }
+  ],
+  "reglas_colision": [
+    "Admisión y periféricos superiores despejados antes de mover árboles y culatas.",
+    "Escape desplazado hacia ±Y/−Z antes de la salida de culatas por ±Y.",
+    "Cárter inferior retirado antes de exponer bomba de aceite y tren del cigüeñal.",
+    "Los desplazamientos del JSON son puntos de partida normalizados; ajustar con bounding boxes reales.",
+    "No atravesar el bloque: la extracción final del cigüeñal en +Z es una convención visual, no una secuencia de taller."
+  ]
+}

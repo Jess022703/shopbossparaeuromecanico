@@ -1,0 +1,5 @@
+MA1.22 Boxster 2.7 2706.195 cm3
+MA1.23 Boxster S 3.4 3436.262 cm3
+MA1.23 Boxster GTS 3.4 3436.262 cm3
+MDB.XA Boxster Spyder 3.8 3799.646 cm3
+99 x 77,5 mm: 3579.425 cm3

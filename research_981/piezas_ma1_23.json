@@ -1,0 +1,1354 @@
+{
+  "schema": "shopboss.engine.parts.v1",
+  "asset": "Porsche Boxster 981 MA1.23 3.4",
+  "unidad_modelado": "mm",
+  "coordenadas": {
+    "origen": "centro del cigüeñal",
+    "X": "eje del cigüeñal; +X hacia volante/transmisión, −X hacia correa de accesorios",
+    "Y": "dirección de bancadas; +Y y −Y son etiquetas de escena, no izquierda/derecha certificadas",
+    "Z": "arriba",
+    "offset_explosion_bbox": "desplazamiento relativo a la diagonal de la caja envolvente ensamblada; valores iniciales artísticos, no cotas Porsche"
+  },
+  "advertencia": "Inventario para visualización exploded-view, no procedimiento de taller. PET confirma relaciones y muchas cantidades, pero no sustituye CAD, mediciones ni escaneo.",
+  "total_registros": 63,
+  "piezas": [
+    {
+      "id": "crankcase",
+      "nombre_es": "Cárter-bloque del cigüeñal",
+      "nombre_pet_en": "Crankcase housing",
+      "cantidad": 1,
+      "grupo": "bloque",
+      "padre": "engine",
+      "eje_extraccion": "fijo",
+      "offset_explosion_bbox": [
+        0,
+        0,
+        0
+      ],
+      "pagina_pet_pdf": 42,
+      "ilustracion_pet": "101-005",
+      "referencia_oem": {
+        "A123": "9A1 101 934 07",
+        "A122": "9A1 101 927 01"
+      },
+      "variante": "MA1.23 / A123 salvo nota",
+      "confianza": "alta_PET",
+      "nota": "Mantener como pieza de referencia; no inventar una división no documentada. Alusil/camisas integradas pertenece a información de familia 9A1."
+    },
+    {
+      "id": "crankshaft",
+      "nombre_es": "Cigüeñal",
+      "nombre_pet_en": "Crankshaft",
+      "cantidad": 1,
+      "grupo": "ciguenal",
+      "padre": "crankcase",
+      "eje_extraccion": "+Z",
+      "offset_explosion_bbox": [
+        0,
+        0,
+        0.55
+      ],
+      "pagina_pet_pdf": 46,
+      "ilustracion_pet": "102-000",
+      "referencia_oem": {
+        "A123": "9A1 102 077 20",
+        "A122": "9A1 102 072 00"
+      },
+      "variante": "MA1.23 / A123 salvo nota",
+      "confianza": "alta_PET",
+      "nota": "Carrera 77,5 mm en A123; 72,5 mm en A122."
+    },
+    {
+      "id": "connecting_rods",
+      "nombre_es": "Bielas",
+      "nombre_pet_en": "Connecting rods",
+      "cantidad": 6,
+      "grupo": "pistones_bielas",
+      "padre": "crankshaft",
+      "eje_extraccion": "±Y según bancada",
+      "offset_explosion_bbox": [
+        0,
+        0.36,
+        0.12
+      ],
+      "pagina_pet_pdf": 46,
+      "ilustracion_pet": "102-000",
+      "referencia_oem": {
+        "conjunto": "9A1 103 914 02"
+      },
+      "variante": "MA1.23 / A123 salvo nota",
+      "confianza": "alta_PET",
+      "nota": "Instancias numeradas por cilindro."
+    },
+    {
+      "id": "rod_bushes",
+      "nombre_es": "Casquillos de pie de biela",
+      "nombre_pet_en": "Bush - connecting rod",
+      "cantidad": 6,
+      "grupo": "pistones_bielas",
+      "padre": "connecting_rods",
+      "eje_extraccion": "+Z local",
+      "offset_explosion_bbox": [
+        0,
+        0,
+        0
+      ],
+      "pagina_pet_pdf": 46,
+      "ilustracion_pet": "102-000",
+      "referencia_oem": {
+        "todas": "9A1 103 122 02"
+      },
+      "variante": "MA1.23 / A123 salvo nota",
+      "confianza": "alta_PET",
+      "nota": "Diámetro indicado D=22 en PET."
+    },
+    {
+      "id": "rod_bolts",
+      "nombre_es": "Tornillos de biela",
+      "nombre_pet_en": "Bolt - connecting rod",
+      "cantidad": 12,
+      "grupo": "pistones_bielas",
+      "padre": "connecting_rods",
+      "eje_extraccion": "eje del tornillo",
+      "offset_explosion_bbox": [
+        0,
+        0,
+        0
+      ],
+      "pagina_pet_pdf": 46,
+      "ilustracion_pet": "102-000",
+      "referencia_oem": {
+        "todas": "9A1 103 115 02"
+      },
+      "variante": "MA1.23 / A123 salvo nota",
+      "confianza": "alta_PET",
+      "nota": "M10 x 1,25 x 51; dos por biela."
+    },
+    {
+      "id": "rod_bearings",
+      "nombre_es": "Casquetes de cojinete de biela",
+      "nombre_pet_en": "Connecting rod bearing shell",
+      "cantidad": 12,
+      "grupo": "pistones_bielas",
+      "padre": "connecting_rods",
+      "eje_extraccion": "normal a la superficie",
+      "offset_explosion_bbox": [
+        0,
+        0,
+        0
+      ],
+      "pagina_pet_pdf": 46,
+      "ilustracion_pet": "102-000",
+      "referencia_oem": {
+        "rojo": "9A1 103 053 00",
+        "amarillo": "9A1 103 053 01",
+        "azul": "9A1 103 053 02"
+      },
+      "variante": "MA1.23 / A123 salvo nota",
+      "confianza": "alta_PET",
+      "nota": "Las referencias son clases de tolerancia, no tres juegos simultáneos."
+    },
+    {
+      "id": "main_bearings_std",
+      "nombre_es": "Casquetes principales estándar",
+      "nombre_pet_en": "Crankshaft bearing",
+      "cantidad": 8,
+      "grupo": "ciguenal",
+      "padre": "crankcase",
+      "eje_extraccion": "±Z según alojamiento",
+      "offset_explosion_bbox": [
+        0,
+        0,
+        0
+      ],
+      "pagina_pet_pdf": 46,
+      "ilustracion_pet": "102-000",
+      "referencia_oem": {
+        "rojo": "9A1 101 064 00",
+        "amarillo": "9A1 101 064 01",
+        "azul": "9A1 101 064 02"
+      },
+      "variante": "MA1.23 / A123 salvo nota",
+      "confianza": "alta_PET",
+      "nota": "Seleccionar una clase de tolerancia por posición."
+    },
+    {
+      "id": "main_bearings_groove",
+      "nombre_es": "Casquetes principales con ranura parcial",
+      "nombre_pet_en": "Crankshaft bearing with partial-groove",
+      "cantidad": 6,
+      "grupo": "ciguenal",
+      "padre": "crankcase",
+      "eje_extraccion": "±Z según alojamiento",
+      "offset_explosion_bbox": [
+        0,
+        0,
+        0
+      ],
+      "pagina_pet_pdf": 46,
+      "ilustracion_pet": "102-000",
+      "referencia_oem": {
+        "rojo": "9A1 101 063 00",
+        "amarillo": "9A1 101 063 01",
+        "azul": "9A1 101 063 02"
+      },
+      "variante": "MA1.23 / A123 salvo nota",
+      "confianza": "alta_PET",
+      "nota": ""
+    },
+    {
+      "id": "main_bearings_end",
+      "nombre_es": "Casquetes principales, tercer tipo",
+      "nombre_pet_en": "Crankshaft bearing",
+      "cantidad": 2,
+      "grupo": "ciguenal",
+      "padre": "crankcase",
+      "eje_extraccion": "±Z según alojamiento",
+      "offset_explosion_bbox": [
+        0,
+        0,
+        0
+      ],
+      "pagina_pet_pdf": 46,
+      "ilustracion_pet": "102-000",
+      "referencia_oem": {
+        "rojo": "9A1 101 052 00",
+        "amarillo": "9A1 101 052 01",
+        "azul": "9A1 101 052 02"
+      },
+      "variante": "MA1.23 / A123 salvo nota",
+      "confianza": "alta_PET",
+      "nota": "Denominación funcional provisional para distinguir la posición 12 del PET."
+    },
+    {
+      "id": "thrust_washers",
+      "nombre_es": "Arandelas de empuje del cigüeñal",
+      "nombre_pet_en": "Thrust washer",
+      "cantidad": 2,
+      "grupo": "ciguenal",
+      "padre": "crankshaft",
+      "eje_extraccion": "±X",
+      "offset_explosion_bbox": [
+        0,
+        0,
+        0
+      ],
+      "pagina_pet_pdf": 46,
+      "ilustracion_pet": "102-000",
+      "referencia_oem": {
+        "todas": "996 101 132 00"
+      },
+      "variante": "MA1.23 / A123 salvo nota",
+      "confianza": "alta_PET",
+      "nota": "D=63 en PET."
+    },
+    {
+      "id": "crank_pulley",
+      "nombre_es": "Polea del cigüeñal con amortiguador",
+      "nombre_pet_en": "Pulley with vibration damper",
+      "cantidad": 1,
+      "grupo": "accesorios",
+      "padre": "crankshaft",
+      "eje_extraccion": "−X",
+      "offset_explosion_bbox": [
+        -0.32,
+        0,
+        0
+      ],
+      "pagina_pet_pdf": 46,
+      "ilustracion_pet": "102-000",
+      "referencia_oem": {
+        "todas": "9A1 102 146 02"
+      },
+      "variante": "MA1.23 / A123 salvo nota",
+      "confianza": "alta_PET",
+      "nota": ""
+    },
+    {
+      "id": "flywheel",
+      "nombre_es": "Volante bimasa",
+      "nombre_pet_en": "Dual-mass flywheel",
+      "cantidad": 1,
+      "grupo": "ciguenal",
+      "padre": "crankshaft",
+      "eje_extraccion": "+X",
+      "offset_explosion_bbox": [
+        0.3,
+        0,
+        0
+      ],
+      "pagina_pet_pdf": 46,
+      "ilustracion_pet": "102-000",
+      "referencia_oem": {
+        "PR480": "981 114 012 10",
+        "PR250": "981 114 020 00"
+      },
+      "variante": "MA1.23 / A123 salvo nota",
+      "confianza": "alta_PET",
+      "nota": "Solo configuración manual; no incluir en PDK."
+    },
+    {
+      "id": "pistons",
+      "nombre_es": "Pistones",
+      "nombre_pet_en": "Piston",
+      "cantidad": 6,
+      "grupo": "pistones_bielas",
+      "padre": "connecting_rods",
+      "eje_extraccion": "±Y según bancada",
+      "offset_explosion_bbox": [
+        0,
+        0.52,
+        0.1
+      ],
+      "pagina_pet_pdf": 49,
+      "ilustracion_pet": "102-005",
+      "referencia_oem": {
+        "A123_PR145_neg": "9A1 103 934 00",
+        "A123_PR145": "9A1 103 933 00"
+      },
+      "variante": "MA1.23 / A123 salvo nota",
+      "confianza": "alta_PET",
+      "nota": "Existen clases de tolerancia; conservar coronas, faldas y alojamientos de aros."
+    },
+    {
+      "id": "piston_rings",
+      "nombre_es": "Juegos de aros de pistón",
+      "nombre_pet_en": "1 set: piston rings",
+      "cantidad": 6,
+      "grupo": "pistones_bielas",
+      "padre": "pistons",
+      "eje_extraccion": "radial local",
+      "offset_explosion_bbox": [
+        0,
+        0,
+        0
+      ],
+      "pagina_pet_pdf": 49,
+      "ilustracion_pet": "102-005",
+      "referencia_oem": {
+        "A123": "9A1 103 065 02",
+        "A122": "9A1 103 050 02"
+      },
+      "variante": "MA1.23 / A123 salvo nota",
+      "confianza": "alta_PET",
+      "nota": "Un juego por pistón; separar aros solo en vista de detalle."
+    },
+    {
+      "id": "piston_circlips",
+      "nombre_es": "Anillos de retención del bulón",
+      "nombre_pet_en": "Securing ring",
+      "cantidad": 12,
+      "grupo": "pistones_bielas",
+      "padre": "pistons",
+      "eje_extraccion": "±Y local",
+      "offset_explosion_bbox": [
+        0,
+        0,
+        0
+      ],
+      "pagina_pet_pdf": 49,
+      "ilustracion_pet": "102-005",
+      "referencia_oem": {
+        "todas": "9A1 103 141 01"
+      },
+      "variante": "MA1.23 / A123 salvo nota",
+      "confianza": "alta_PET",
+      "nota": ""
+    },
+    {
+      "id": "cylinder_heads",
+      "nombre_es": "Culatas",
+      "nombre_pet_en": "Cylinder head",
+      "cantidad": 2,
+      "grupo": "culatas",
+      "padre": "crankcase",
+      "eje_extraccion": "±Y",
+      "offset_explosion_bbox": [
+        0,
+        0.46,
+        0.1
+      ],
+      "pagina_pet_pdf": 51,
+      "ilustracion_pet": "103-000",
+      "referencia_oem": {
+        "A123_cil_1_3": "9A1 104 913 15"
+      },
+      "variante": "MA1.23 / A123 salvo nota",
+      "confianza": "alta_PET",
+      "nota": "Una por bancada; confirmar la referencia de la segunda bancada en la tabla 52 antes de grabar metadatos OEM."
+    },
+    {
+      "id": "head_gaskets",
+      "nombre_es": "Juntas de culata",
+      "nombre_pet_en": "Cylinder head gasket",
+      "cantidad": 2,
+      "grupo": "culatas",
+      "padre": "cylinder_heads",
+      "eje_extraccion": "±Y",
+      "offset_explosion_bbox": [
+        0,
+        0,
+        0
+      ],
+      "pagina_pet_pdf": 51,
+      "ilustracion_pet": "103-000",
+      "referencia_oem": {
+        "A123_ejemplo": "9A1 104 143 04"
+      },
+      "variante": "MA1.23 / A123 salvo nota",
+      "confianza": "alta_PET",
+      "nota": "Verificar referencia por bancada/PR; geometría de tres cámaras por junta."
+    },
+    {
+      "id": "valve_covers",
+      "nombre_es": "Tapas de válvulas",
+      "nombre_pet_en": "Valve cover",
+      "cantidad": 2,
+      "grupo": "tapas_arboles",
+      "padre": "cylinder_heads",
+      "eje_extraccion": "+Z y ±Y",
+      "offset_explosion_bbox": [
+        0,
+        0.25,
+        0.36
+      ],
+      "pagina_pet_pdf": 51,
+      "ilustracion_pet": "103-000",
+      "referencia_oem": null,
+      "variante": "MA1.23 / A123 salvo nota",
+      "confianza": "alta_PET",
+      "nota": "Separar primero para descubrir los cuatro árboles."
+    },
+    {
+      "id": "valve_cover_gaskets",
+      "nombre_es": "Juntas de tapa de válvulas",
+      "nombre_pet_en": "Valve cover gasket",
+      "cantidad": 2,
+      "grupo": "tapas_arboles",
+      "padre": "valve_covers",
+      "eje_extraccion": "+Z",
+      "offset_explosion_bbox": [
+        0,
+        0,
+        0
+      ],
+      "pagina_pet_pdf": 51,
+      "ilustracion_pet": "103-000",
+      "referencia_oem": null,
+      "variante": "MA1.23 / A123 salvo nota",
+      "confianza": "alta_geometria_media_referencia",
+      "nota": "La lámina muestra la junta perimetral; revisar nomenclatura exacta de tabla para cada lado."
+    },
+    {
+      "id": "intake_valves",
+      "nombre_es": "Válvulas de admisión",
+      "nombre_pet_en": "Intake valve",
+      "cantidad": 12,
+      "grupo": "valvulas",
+      "padre": "cylinder_heads",
+      "eje_extraccion": "eje de vástago",
+      "offset_explosion_bbox": [
+        0,
+        0,
+        0
+      ],
+      "pagina_pet_pdf": 53,
+      "ilustracion_pet": "103-005",
+      "referencia_oem": null,
+      "variante": "MA1.23 / A123 salvo nota",
+      "confianza": "alta_PET",
+      "nota": ""
+    },
+    {
+      "id": "exhaust_valves",
+      "nombre_es": "Válvulas de escape",
+      "nombre_pet_en": "Exhaust valve",
+      "cantidad": 12,
+      "grupo": "valvulas",
+      "padre": "cylinder_heads",
+      "eje_extraccion": "eje de vástago",
+      "offset_explosion_bbox": [
+        0,
+        0,
+        0
+      ],
+      "pagina_pet_pdf": 53,
+      "ilustracion_pet": "103-005",
+      "referencia_oem": null,
+      "variante": "MA1.23 / A123 salvo nota",
+      "confianza": "alta_PET",
+      "nota": ""
+    },
+    {
+      "id": "valve_stem_seals",
+      "nombre_es": "Retenes de vástago de válvula",
+      "nombre_pet_en": "Valve stem seal",
+      "cantidad": 24,
+      "grupo": "valvulas",
+      "padre": "cylinder_heads",
+      "eje_extraccion": "eje de vástago",
+      "offset_explosion_bbox": [
+        0,
+        0,
+        0
+      ],
+      "pagina_pet_pdf": 53,
+      "ilustracion_pet": "103-005",
+      "referencia_oem": null,
+      "variante": "MA1.23 / A123 salvo nota",
+      "confianza": "alta_PET",
+      "nota": ""
+    },
+    {
+      "id": "camshafts",
+      "nombre_es": "Árboles de levas",
+      "nombre_pet_en": "Camshaft",
+      "cantidad": 4,
+      "grupo": "tapas_arboles",
+      "padre": "cylinder_heads",
+      "eje_extraccion": "+Z y ±Y",
+      "offset_explosion_bbox": [
+        0,
+        0.32,
+        0.48
+      ],
+      "pagina_pet_pdf": 56,
+      "ilustracion_pet": "103-010",
+      "referencia_oem": {
+        "A123_adm_cil_1_3": "9A1 105 283 01"
+      },
+      "variante": "MA1.23 / A123 salvo nota",
+      "confianza": "alta_PET",
+      "nota": "Dos por culata; árboles ensamblados según formación Porsche."
+    },
+    {
+      "id": "cam_adjusters",
+      "nombre_es": "Reguladores VarioCam Plus",
+      "nombre_pet_en": "Camshaft adjuster unit",
+      "cantidad": 2,
+      "grupo": "tapas_arboles",
+      "padre": "camshafts",
+      "eje_extraccion": "eje del árbol",
+      "offset_explosion_bbox": [
+        0,
+        0,
+        0
+      ],
+      "pagina_pet_pdf": 56,
+      "ilustracion_pet": "103-010",
+      "referencia_oem": null,
+      "variante": "MA1.23 / A123 salvo nota",
+      "confianza": "alta_PET",
+      "nota": "En admisión; rango de regulación de 50° de cigüeñal según formación."
+    },
+    {
+      "id": "hydraulic_tappets",
+      "nombre_es": "Taqués hidráulicos",
+      "nombre_pet_en": "Hydraulic tappet",
+      "cantidad": 24,
+      "grupo": "tapas_arboles",
+      "padre": "cylinder_heads",
+      "eje_extraccion": "+Z local",
+      "offset_explosion_bbox": [
+        0,
+        0,
+        0
+      ],
+      "pagina_pet_pdf": 56,
+      "ilustracion_pet": "103-010",
+      "referencia_oem": null,
+      "variante": "MA1.23 / A123 salvo nota",
+      "confianza": "alta_PET",
+      "nota": ""
+    },
+    {
+      "id": "timing_chains",
+      "nombre_es": "Cadenas principales de distribución",
+      "nombre_pet_en": "Timing chain",
+      "cantidad": 2,
+      "grupo": "distribucion",
+      "padre": "crankcase",
+      "eje_extraccion": "+X",
+      "offset_explosion_bbox": [
+        0.28,
+        0,
+        0.1
+      ],
+      "pagina_pet_pdf": 59,
+      "ilustracion_pet": "103-015",
+      "referencia_oem": {
+        "todas": "9A1 105 142 02"
+      },
+      "variante": "MA1.23 / A123 salvo nota",
+      "confianza": "alta_PET",
+      "nota": "Una por bancada; trayectoria cerrada alrededor de piñones."
+    },
+    {
+      "id": "chain_tensioners",
+      "nombre_es": "Tensores de cadena",
+      "nombre_pet_en": "Chain tensioner",
+      "cantidad": 2,
+      "grupo": "distribucion",
+      "padre": "timing_chains",
+      "eje_extraccion": "eje de montaje",
+      "offset_explosion_bbox": [
+        0,
+        0,
+        0
+      ],
+      "pagina_pet_pdf": 59,
+      "ilustracion_pet": "103-015",
+      "referencia_oem": null,
+      "variante": "MA1.23 / A123 salvo nota",
+      "confianza": "alta_PET",
+      "nota": ""
+    },
+    {
+      "id": "chain_guides",
+      "nombre_es": "Guías y patines de cadena",
+      "nombre_pet_en": "Tensioning blade / slide rail",
+      "cantidad": null,
+      "grupo": "distribucion",
+      "padre": "timing_chains",
+      "eje_extraccion": "+X",
+      "offset_explosion_bbox": [
+        0,
+        0,
+        0
+      ],
+      "pagina_pet_pdf": 59,
+      "ilustracion_pet": "103-015",
+      "referencia_oem": null,
+      "variante": "MA1.23 / A123 salvo nota",
+      "confianza": "media_revisar_conteo",
+      "nota": "Separar cada guía visible; completar cantidades con posiciones 5–9 de la tabla 60."
+    },
+    {
+      "id": "oil_pump_chain",
+      "nombre_es": "Cadena de accionamiento de bomba de aceite",
+      "nombre_pet_en": "Oil pump drive chain",
+      "cantidad": 1,
+      "grupo": "distribucion",
+      "padre": "oil_pump",
+      "eje_extraccion": "+X",
+      "offset_explosion_bbox": [
+        0,
+        0,
+        0
+      ],
+      "pagina_pet_pdf": 59,
+      "ilustracion_pet": "103-015",
+      "referencia_oem": null,
+      "variante": "MA1.23 / A123 salvo nota",
+      "confianza": "alta_lamina_media_nombre",
+      "nota": "Posición 10 de la lámina; confirmar denominación literal en tabla 60."
+    },
+    {
+      "id": "oil_pump",
+      "nombre_es": "Bomba de aceite variable",
+      "nombre_pet_en": "Oil pump",
+      "cantidad": 1,
+      "grupo": "lubricacion",
+      "padre": "crankcase",
+      "eje_extraccion": "+X",
+      "offset_explosion_bbox": [
+        0.26,
+        0,
+        -0.1
+      ],
+      "pagina_pet_pdf": 61,
+      "ilustracion_pet": "104-000",
+      "referencia_oem": {
+        "actual": "9A1 107 050 12"
+      },
+      "variante": "MA1.23 / A123 salvo nota",
+      "confianza": "alta_PET",
+      "nota": "Bomba variable; incluir chupador/filtro de aspiración como subconjunto."
+    },
+    {
+      "id": "oil_sump_lower",
+      "nombre_es": "Cárter de aceite inferior",
+      "nombre_pet_en": "Oil sump, lower part",
+      "cantidad": 1,
+      "grupo": "carter_aceite",
+      "padre": "crankcase",
+      "eje_extraccion": "−Z",
+      "offset_explosion_bbox": [
+        0,
+        0,
+        -0.36
+      ],
+      "pagina_pet_pdf": 63,
+      "ilustracion_pet": "104-002",
+      "referencia_oem": {
+        "actual": "9A1 107 032 76"
+      },
+      "variante": "MA1.23 / A123 salvo nota",
+      "confianza": "alta_PET",
+      "nota": ""
+    },
+    {
+      "id": "oil_sump_upper",
+      "nombre_es": "Cárter de aceite superior",
+      "nombre_pet_en": "Oil sump, upper part",
+      "cantidad": 1,
+      "grupo": "carter_aceite",
+      "padre": "crankcase",
+      "eje_extraccion": "−Z",
+      "offset_explosion_bbox": [
+        0,
+        0,
+        -0.22
+      ],
+      "pagina_pet_pdf": 63,
+      "ilustracion_pet": "104-002",
+      "referencia_oem": null,
+      "variante": "MA1.23 / A123 salvo nota",
+      "confianza": "alta_PET_sin_oem",
+      "nota": ""
+    },
+    {
+      "id": "oil_sump_gasket",
+      "nombre_es": "Junta de cárter",
+      "nombre_pet_en": "Gasket for oil sump",
+      "cantidad": 1,
+      "grupo": "carter_aceite",
+      "padre": "oil_sump_lower",
+      "eje_extraccion": "−Z",
+      "offset_explosion_bbox": [
+        0,
+        0,
+        0
+      ],
+      "pagina_pet_pdf": 63,
+      "ilustracion_pet": "104-002",
+      "referencia_oem": {
+        "todas": "9A1 107 325 02"
+      },
+      "variante": "MA1.23 / A123 salvo nota",
+      "confianza": "alta_PET",
+      "nota": ""
+    },
+    {
+      "id": "sump_bolts",
+      "nombre_es": "Tornillos Torx del cárter",
+      "nombre_pet_en": "Torx screw",
+      "cantidad": 44,
+      "grupo": "carter_aceite",
+      "padre": "oil_sump_lower",
+      "eje_extraccion": "eje del tornillo",
+      "offset_explosion_bbox": [
+        0,
+        0,
+        0
+      ],
+      "pagina_pet_pdf": 63,
+      "ilustracion_pet": "104-002",
+      "referencia_oem": {
+        "todas": "9A1 107 313 00"
+      },
+      "variante": "MA1.23 / A123 salvo nota",
+      "confianza": "alta_PET",
+      "nota": "M6 x 25; usar instancias, no mallas únicas repetidas."
+    },
+    {
+      "id": "oil_filter",
+      "nombre_es": "Filtro de aceite",
+      "nombre_pet_en": "Oil filter set",
+      "cantidad": 1,
+      "grupo": "lubricacion",
+      "padre": "crankcase",
+      "eje_extraccion": "eje del cartucho",
+      "offset_explosion_bbox": [
+        0,
+        0,
+        0
+      ],
+      "pagina_pet_pdf": 65,
+      "ilustracion_pet": "104-005",
+      "referencia_oem": {
+        "conjunto": "9A1 107 024 00"
+      },
+      "variante": "MA1.23 / A123 salvo nota",
+      "confianza": "alta_PET",
+      "nota": ""
+    },
+    {
+      "id": "oil_heat_exchanger",
+      "nombre_es": "Intercambiador aceite-agua",
+      "nombre_pet_en": "Heat exchanger",
+      "cantidad": 1,
+      "grupo": "lubricacion",
+      "padre": "crankcase",
+      "eje_extraccion": "eje de montaje",
+      "offset_explosion_bbox": [
+        0,
+        0,
+        0
+      ],
+      "pagina_pet_pdf": 65,
+      "ilustracion_pet": "104-005",
+      "referencia_oem": null,
+      "variante": "MA1.23 / A123 salvo nota",
+      "confianza": "alta_PET_sin_oem",
+      "nota": ""
+    },
+    {
+      "id": "oil_separator",
+      "nombre_es": "Separador de aceite / desespumado",
+      "nombre_pet_en": "Oil separator",
+      "cantidad": 1,
+      "grupo": "lubricacion",
+      "padre": "crankcase",
+      "eje_extraccion": "eje de montaje",
+      "offset_explosion_bbox": [
+        0,
+        0,
+        0
+      ],
+      "pagina_pet_pdf": 65,
+      "ilustracion_pet": "104-005",
+      "referencia_oem": null,
+      "variante": "MA1.23 / A123 salvo nota",
+      "confianza": "alta_PET_sin_oem",
+      "nota": ""
+    },
+    {
+      "id": "oil_level_sensor",
+      "nombre_es": "Sensor ultrasónico de nivel y temperatura",
+      "nombre_pet_en": "Oil level sensor",
+      "cantidad": 1,
+      "grupo": "carter_aceite",
+      "padre": "oil_sump_lower",
+      "eje_extraccion": "−Z",
+      "offset_explosion_bbox": [
+        0,
+        0,
+        0
+      ],
+      "pagina_pet_pdf": 63,
+      "ilustracion_pet": "104-002",
+      "referencia_oem": null,
+      "variante": "MA1.23 / A123 salvo nota",
+      "confianza": "alta_funcion_media_pagina",
+      "nota": "Función verificada en formación AfterSales, pág. PDF 34."
+    },
+    {
+      "id": "crankcase_vent_covers",
+      "nombre_es": "Tapas de ventilación del cárter",
+      "nombre_pet_en": "Cover, crankcase housing bleeding",
+      "cantidad": 2,
+      "grupo": "ventilacion",
+      "padre": "crankcase",
+      "eje_extraccion": "±Y",
+      "offset_explosion_bbox": [
+        0,
+        0,
+        0
+      ],
+      "pagina_pet_pdf": 68,
+      "ilustracion_pet": "104-010",
+      "referencia_oem": {
+        "cil_4_6": "9A1 105 038 00",
+        "cil_1_3": "9A1 105 039 00"
+      },
+      "variante": "MA1.23 / A123 salvo nota",
+      "confianza": "alta_PET",
+      "nota": ""
+    },
+    {
+      "id": "vacuum_pump",
+      "nombre_es": "Bomba de vacío",
+      "nombre_pet_en": "Vacuum pump",
+      "cantidad": 1,
+      "grupo": "ventilacion",
+      "padre": "crankcase",
+      "eje_extraccion": "eje de montaje",
+      "offset_explosion_bbox": [
+        0,
+        0,
+        0
+      ],
+      "pagina_pet_pdf": 68,
+      "ilustracion_pet": "104-010",
+      "referencia_oem": null,
+      "variante": "MA1.23 / A123 salvo nota",
+      "confianza": "alta_PET_sin_oem",
+      "nota": ""
+    },
+    {
+      "id": "water_pump",
+      "nombre_es": "Bomba de refrigerante",
+      "nombre_pet_en": "Coolant pump housing",
+      "cantidad": 1,
+      "grupo": "refrigeracion",
+      "padre": "crankcase",
+      "eje_extraccion": "−X",
+      "offset_explosion_bbox": [
+        -0.34,
+        0,
+        -0.06
+      ],
+      "pagina_pet_pdf": 70,
+      "ilustracion_pet": "105-000",
+      "referencia_oem": {
+        "actual": "9A1 106 039 01"
+      },
+      "variante": "MA1.23 / A123 salvo nota",
+      "confianza": "alta_PET",
+      "nota": "Modelar polea, cuerpo, alojamiento y juntas por separado."
+    },
+    {
+      "id": "thermostat",
+      "nombre_es": "Termostato y alojamiento",
+      "nombre_pet_en": "Thermostat housing",
+      "cantidad": 1,
+      "grupo": "refrigeracion",
+      "padre": "water_pump",
+      "eje_extraccion": "−X",
+      "offset_explosion_bbox": [
+        0,
+        0,
+        0
+      ],
+      "pagina_pet_pdf": 70,
+      "ilustracion_pet": "105-000",
+      "referencia_oem": null,
+      "variante": "MA1.23 / A123 salvo nota",
+      "confianza": "alta_PET_sin_oem",
+      "nota": ""
+    },
+    {
+      "id": "coolant_pipes",
+      "nombre_es": "Tubos y manguitos de refrigerante del motor",
+      "nombre_pet_en": "Water pipe / water hose",
+      "cantidad": null,
+      "grupo": "refrigeracion",
+      "padre": "water_pump",
+      "eje_extraccion": "según recorrido",
+      "offset_explosion_bbox": [
+        0,
+        0,
+        0
+      ],
+      "pagina_pet_pdf": 70,
+      "ilustracion_pet": "105-000",
+      "referencia_oem": null,
+      "variante": "MA1.23 / A123 salvo nota",
+      "confianza": "alta_grupo_media_cantidad",
+      "nota": "No incluir radiadores delanteros en el asset del motor salvo contexto del vehículo."
+    },
+    {
+      "id": "air_filters",
+      "nombre_es": "Cajas y filtros de aire",
+      "nombre_pet_en": "Air filter",
+      "cantidad": 2,
+      "grupo": "admision",
+      "padre": "intake_manifold",
+      "eje_extraccion": "+Z y ±Y",
+      "offset_explosion_bbox": [
+        0,
+        0.35,
+        0.3
+      ],
+      "pagina_pet_pdf": 87,
+      "ilustracion_pet": "106-000",
+      "referencia_oem": null,
+      "variante": "MA1.23 / A123 salvo nota",
+      "confianza": "alta_PET",
+      "nota": "Izquierda y derecha; pertenecen al conjunto de admisión del vehículo."
+    },
+    {
+      "id": "intake_manifold",
+      "nombre_es": "Distribuidor de admisión",
+      "nombre_pet_en": "Intake air distributor",
+      "cantidad": 2,
+      "grupo": "admision",
+      "padre": "cylinder_heads",
+      "eje_extraccion": "+Z",
+      "offset_explosion_bbox": [
+        0,
+        0,
+        0.48
+      ],
+      "pagina_pet_pdf": 92,
+      "ilustracion_pet": "107-010",
+      "referencia_oem": {
+        "A123": "9A1 110 115 02"
+      },
+      "variante": "MA1.23 / A123 salvo nota",
+      "confianza": "alta_PET",
+      "nota": "Dos mitades/secciones según cantidad PET; el 3.4 incorpora mariposa de sintonía conmutable."
+    },
+    {
+      "id": "intake_seals",
+      "nombre_es": "Juntas del distribuidor de admisión",
+      "nombre_pet_en": "Seal",
+      "cantidad": 6,
+      "grupo": "admision",
+      "padre": "intake_manifold",
+      "eje_extraccion": "+Z",
+      "offset_explosion_bbox": [
+        0,
+        0,
+        0
+      ],
+      "pagina_pet_pdf": 92,
+      "ilustracion_pet": "107-010",
+      "referencia_oem": {
+        "todas": "9A1 110 215 01"
+      },
+      "variante": "MA1.23 / A123 salvo nota",
+      "confianza": "alta_PET",
+      "nota": ""
+    },
+    {
+      "id": "throttle_body",
+      "nombre_es": "Cuerpo de mariposa",
+      "nombre_pet_en": "Throttle valve adapter",
+      "cantidad": 1,
+      "grupo": "admision",
+      "padre": "intake_manifold",
+      "eje_extraccion": "+X",
+      "offset_explosion_bbox": [
+        0.28,
+        0,
+        0.4
+      ],
+      "pagina_pet_pdf": 92,
+      "ilustracion_pet": "107-010",
+      "referencia_oem": null,
+      "variante": "MA1.23 / A123 salvo nota",
+      "confianza": "alta_PET",
+      "nota": ""
+    },
+    {
+      "id": "high_pressure_pump",
+      "nombre_es": "Bomba de combustible de alta presión",
+      "nombre_pet_en": "High pressure pump",
+      "cantidad": 1,
+      "grupo": "combustible",
+      "padre": "cylinder_heads",
+      "eje_extraccion": "+Z y ±Y",
+      "offset_explosion_bbox": [
+        0,
+        0.25,
+        0.35
+      ],
+      "pagina_pet_pdf": 89,
+      "ilustracion_pet": "107-005",
+      "referencia_oem": {
+        "actual": "9A1 110 315 06"
+      },
+      "variante": "MA1.23 / A123 salvo nota",
+      "confianza": "alta_PET",
+      "nota": ""
+    },
+    {
+      "id": "fuel_rails",
+      "nombre_es": "Rampas de combustible",
+      "nombre_pet_en": "Fuel collection pipe",
+      "cantidad": 2,
+      "grupo": "combustible",
+      "padre": "cylinder_heads",
+      "eje_extraccion": "+Z y ±Y",
+      "offset_explosion_bbox": [
+        0,
+        0,
+        0
+      ],
+      "pagina_pet_pdf": 89,
+      "ilustracion_pet": "107-005",
+      "referencia_oem": null,
+      "variante": "MA1.23 / A123 salvo nota",
+      "confianza": "alta_grupo_media_oem",
+      "nota": ""
+    },
+    {
+      "id": "fuel_injectors",
+      "nombre_es": "Inyectores de seis orificios",
+      "nombre_pet_en": "Injector",
+      "cantidad": 6,
+      "grupo": "combustible",
+      "padre": "fuel_rails",
+      "eje_extraccion": "eje del inyector",
+      "offset_explosion_bbox": [
+        0,
+        0,
+        0
+      ],
+      "pagina_pet_pdf": 89,
+      "ilustracion_pet": "107-005",
+      "referencia_oem": null,
+      "variante": "MA1.23 / A123 salvo nota",
+      "confianza": "alta_funcion_media_conteo_PET",
+      "nota": "Seis orificios confirmados por formación; cantidad derivada de uno por cilindro."
+    },
+    {
+      "id": "ignition_coils",
+      "nombre_es": "Bobinas de encendido individuales",
+      "nombre_pet_en": "Ignition coil with integrated driver",
+      "cantidad": 6,
+      "grupo": "encendido",
+      "padre": "valve_covers",
+      "eje_extraccion": "+Z local",
+      "offset_explosion_bbox": [
+        0,
+        0,
+        0
+      ],
+      "pagina_pet_pdf": null,
+      "ilustracion_pet": null,
+      "referencia_oem": null,
+      "variante": "MA1.23 / A123 salvo nota",
+      "confianza": "alta_formacion_sin_pagina_PET",
+      "nota": "Formación AfterSales, pág. PDF 42; seis por cilindro individual."
+    },
+    {
+      "id": "spark_plugs",
+      "nombre_es": "Bujías",
+      "nombre_pet_en": "Spark plug",
+      "cantidad": 6,
+      "grupo": "encendido",
+      "padre": "cylinder_heads",
+      "eje_extraccion": "eje de rosca",
+      "offset_explosion_bbox": [
+        0,
+        0,
+        0
+      ],
+      "pagina_pet_pdf": null,
+      "ilustracion_pet": null,
+      "referencia_oem": null,
+      "variante": "MA1.23 / A123 salvo nota",
+      "confianza": "alta_general_media_PET",
+      "nota": "Completar referencia OEM con catálogo eléctrico antes de producción final."
+    },
+    {
+      "id": "engine_harness",
+      "nombre_es": "Mazo de cables y sensores del motor",
+      "nombre_pet_en": "Engine wiring harness / sensors",
+      "cantidad": 1,
+      "grupo": "encendido",
+      "padre": "engine",
+      "eje_extraccion": "rutas separadas",
+      "offset_explosion_bbox": [
+        0,
+        0,
+        0
+      ],
+      "pagina_pet_pdf": null,
+      "ilustracion_pet": null,
+      "referencia_oem": null,
+      "variante": "MA1.23 / A123 salvo nota",
+      "confianza": "media_referencia_fotografica",
+      "nota": "Modelar por ramas y conectores visibles; no seguir un trazado no documentado."
+    },
+    {
+      "id": "serpentine_belt",
+      "nombre_es": "Correa de accesorios",
+      "nombre_pet_en": "V-belt",
+      "cantidad": 1,
+      "grupo": "accesorios",
+      "padre": "crankcase",
+      "eje_extraccion": "−X",
+      "offset_explosion_bbox": [
+        -0.4,
+        0,
+        0
+      ],
+      "pagina_pet_pdf": 44,
+      "ilustracion_pet": "101-010",
+      "referencia_oem": {
+        "todas": "9A1 102 218 00"
+      },
+      "variante": "MA1.23 / A123 salvo nota",
+      "confianza": "alta_PET",
+      "nota": ""
+    },
+    {
+      "id": "belt_tensioner",
+      "nombre_es": "Tensor de correa",
+      "nombre_pet_en": "Belt tensioner",
+      "cantidad": 1,
+      "grupo": "accesorios",
+      "padre": "crankcase",
+      "eje_extraccion": "−X",
+      "offset_explosion_bbox": [
+        -0.34,
+        0,
+        0
+      ],
+      "pagina_pet_pdf": 44,
+      "ilustracion_pet": "101-010",
+      "referencia_oem": null,
+      "variante": "MA1.23 / A123 salvo nota",
+      "confianza": "alta_PET",
+      "nota": ""
+    },
+    {
+      "id": "alternator",
+      "nombre_es": "Alternador",
+      "nombre_pet_en": "Alternator",
+      "cantidad": 1,
+      "grupo": "accesorios",
+      "padre": "crankcase",
+      "eje_extraccion": "−X",
+      "offset_explosion_bbox": [
+        -0.34,
+        -0.15,
+        0
+      ],
+      "pagina_pet_pdf": 44,
+      "ilustracion_pet": "101-010",
+      "referencia_oem": null,
+      "variante": "MA1.23 / A123 salvo nota",
+      "confianza": "alta_grupo_media_oem",
+      "nota": ""
+    },
+    {
+      "id": "ac_compressor",
+      "nombre_es": "Compresor de aire acondicionado",
+      "nombre_pet_en": "Air conditioning compressor",
+      "cantidad": 1,
+      "grupo": "accesorios",
+      "padre": "crankcase",
+      "eje_extraccion": "−X",
+      "offset_explosion_bbox": [
+        -0.34,
+        0.15,
+        0
+      ],
+      "pagina_pet_pdf": 44,
+      "ilustracion_pet": "101-010",
+      "referencia_oem": null,
+      "variante": "MA1.23 / A123 salvo nota",
+      "confianza": "alta_grupo_media_oem",
+      "nota": ""
+    },
+    {
+      "id": "starter",
+      "nombre_es": "Motor de arranque",
+      "nombre_pet_en": "Starter motor",
+      "cantidad": 1,
+      "grupo": "accesorios",
+      "padre": "crankcase",
+      "eje_extraccion": "+X/−Z",
+      "offset_explosion_bbox": [
+        0,
+        0,
+        0
+      ],
+      "pagina_pet_pdf": null,
+      "ilustracion_pet": null,
+      "referencia_oem": null,
+      "variante": "MA1.23 / A123 salvo nota",
+      "confianza": "media_fotografia",
+      "nota": "Incluir solo si se modela el motor con periféricos; confirmar en PET eléctrico."
+    },
+    {
+      "id": "engine_mounts",
+      "nombre_es": "Soportes y consolas del motor",
+      "nombre_pet_en": "Engine suspension / engine brackets",
+      "cantidad": null,
+      "grupo": "soportes",
+      "padre": "crankcase",
+      "eje_extraccion": "±Y",
+      "offset_explosion_bbox": [
+        0,
+        0,
+        0
+      ],
+      "pagina_pet_pdf": 96,
+      "ilustracion_pet": "109-000",
+      "referencia_oem": {
+        "consola": "9A1 375 124 02"
+      },
+      "variante": "MA1.23 / A123 salvo nota",
+      "confianza": "alta_PET",
+      "nota": "Suspensión de cuatro apoyos; no equivale a cuatro copias de la misma pieza."
+    },
+    {
+      "id": "exhaust_manifolds",
+      "nombre_es": "Colectores de escape con catalizador",
+      "nombre_pet_en": "Exhaust manifold with catalytic converter",
+      "cantidad": 2,
+      "grupo": "escape",
+      "padre": "cylinder_heads",
+      "eje_extraccion": "±Y y −Z",
+      "offset_explosion_bbox": [
+        0,
+        0.48,
+        -0.18
+      ],
+      "pagina_pet_pdf": 104,
+      "ilustracion_pet": "202-000",
+      "referencia_oem": null,
+      "variante": "MA1.23 / A123 salvo nota",
+      "confianza": "alta_grupo_media_oem",
+      "nota": ""
+    },
+    {
+      "id": "silencers",
+      "nombre_es": "Silenciadores izquierdo y derecho",
+      "nombre_pet_en": "Silencer left / right",
+      "cantidad": 2,
+      "grupo": "escape",
+      "padre": "exhaust_manifolds",
+      "eje_extraccion": "±Y y +X",
+      "offset_explosion_bbox": [
+        0,
+        0,
+        0
+      ],
+      "pagina_pet_pdf": 104,
+      "ilustracion_pet": "202-000",
+      "referencia_oem": null,
+      "variante": "MA1.23 / A123 salvo nota",
+      "confianza": "alta_grupo_media_oem",
+      "nota": ""
+    },
+    {
+      "id": "tailpipe",
+      "nombre_es": "Cola de escape",
+      "nombre_pet_en": "Tailpipe",
+      "cantidad": 1,
+      "grupo": "escape",
+      "padre": "silencers",
+      "eje_extraccion": "+X",
+      "offset_explosion_bbox": [
+        0,
+        0,
+        0
+      ],
+      "pagina_pet_pdf": 104,
+      "ilustracion_pet": "202-000",
+      "referencia_oem": {
+        "A123_base": "981 111 361 00"
+      },
+      "variante": "MA1.23 / A123 salvo nota",
+      "confianza": "alta_PET",
+      "nota": "La forma y el acabado dependen de PR y escape deportivo; elegir una configuración."
+    },
+    {
+      "id": "sport_exhaust_control",
+      "nombre_es": "Control del escape deportivo",
+      "nombre_pet_en": "Exhaust system sport control",
+      "cantidad": 1,
+      "grupo": "escape",
+      "padre": "silencers",
+      "eje_extraccion": "+Z",
+      "offset_explosion_bbox": [
+        0,
+        0,
+        0
+      ],
+      "pagina_pet_pdf": 112,
+      "ilustracion_pet": "202-015",
+      "referencia_oem": null,
+      "variante": "MA1.23 / A123 salvo nota",
+      "confianza": "opcional_PR_XLF",
+      "nota": "Solo si se elige PR:XLF; incluir válvula de conmutación y soportes."
+    }
+  ]
+}

@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { PageHeader } from "@/components/layout/app-shell";
+import EngineExperience from "@/components/engine/engine-experience";
 import { StatusBadge } from "@/components/ui/status-badge";
 import { formatCurrency, formatShortDate } from "@/lib/format";
 import { getDashboardData } from "@/lib/store";
@@ -35,20 +36,9 @@ export default async function DashboardPage() {
         </article>
       </section>
 
-      <section className="panel brand-video-panel" aria-label="Video de marca Euromecanico Corp">
-        <div className="brand-video-copy">
-          <span className="eyebrow">Euromecanico Corp</span>
-          <h2>Presentacion premium</h2>
-          <p>Independent Porsche Specialists</p>
-        </div>
-        <div className="brand-video-frame">
-          <video className="brand-video" autoPlay muted loop playsInline preload="metadata" controls>
-            <source src="/assets/premium-logo-reveal.mp4" type="video/mp4" />
-          </video>
-        </div>
-      </section>
+      <EngineExperience />
 
-      <section className="content-grid">
+      <section className="content-grid" id="dashboard-resumen">
         <article className="panel ro-panel">
           <div className="panel-header">
             <h2>Ordenes de reparacion</h2>

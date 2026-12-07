@@ -1,0 +1,12 @@
+{
+  "estado": "ok",
+  "comprobaciones_superadas": 124,
+  "errores": [],
+  "archivos": {
+    "piezas": 63,
+    "etapas": 12,
+    "imagenes_markdown": 18,
+    "fotografias": 10,
+    "laminas_pet": 22
+  }
+}
