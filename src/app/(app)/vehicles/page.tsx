@@ -8,6 +8,11 @@ export default async function VehiclesPage() {
     <>
       <PageHeader title="Vehiculos" description="Registro de VIN, millaje e historial" />
       <section className="content-grid">
+        <article className="panel">
+          <div className="panel-header"><h2>Extensiones de garantía</h2></div>
+          <p>Busca el año, la marca y el modelo en Crew Chief. Confirma la cobertura del VIN con el fabricante antes de cotizar.</p>
+          <a className="button" href="https://crewchief.cc/tools/warranty-extensions" target="_blank" rel="noopener noreferrer">Consultar en Crew Chief ↗</a>
+        </article>
         <form className="panel half" action="/api/vehicles" method="post">
           <div className="panel-header"><h2>Nuevo vehiculo</h2></div>
           <div className="form-grid">
